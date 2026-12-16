@@ -250,14 +250,19 @@ def _():
 
 
 @app.cell
-def _(subprocess):
-    subprocess.run("manim-slides convert SimpleSlides -c controls=true simple.html --one-file", shell=True, check=True)
-    return
+def _(Path, subprocess):
+    slides_path = Path("simple.html")
+    subprocess.run(
+        f"manim-slides convert SimpleSlides -c controls=true {slides_path} --one-file",
+        shell=True,
+        check=True,
+    )
+    return (slides_path,)
 
 
 @app.cell
-def _(Path, mo):
-    mo.iframe(Path("simple.html").read_text())
+def _(mo, slides_path):
+    mo.iframe(slides_path.read_text())
     return
 
 
