@@ -1,0 +1,87 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": "f6ab94a453727c48994f0f721d5988c0"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "b83e697f84dd780233914b38f740577b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "00e139fdf226c9c30b87476642758c5b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"cryptographic-address-checksum-poisoning-explorer\">Cryptographic Address Checksum &amp; Poisoning Explorer</h1>\n<span class=\"paragraph\">Many production forms and AI-agent pipelines validate blockchain addresses with <strong>regular expressions alone</strong>. Because regex only checks length and alphabet membership, single-character typos, homoglyph swaps, and vanity address-poisoning lookalikes pass silently.</span>\n<span class=\"paragraph\">Use this interactive notebook to compare <strong>regex-only validation</strong> against <strong>deterministic cryptographic checksum verification</strong> (<code>Base58Check</code>, <code>Bech32</code> / <code>Bech32m</code>, and <code>Stellar StrKey CRC16-XModem</code>), and inspect prefix/suffix spoofing similarity.</span>\n<ul>\n<li>Open 2,000-sample benchmark dataset (CC BY 4.0): <a href=\"https://github.com/1138014573/multichain-address-validation-dataset\" rel=\"noopener noreferrer\" target=\"_blank\">multichain-address-validation-dataset</a></li>\n<li>Multi-chain address specification reference: <a href=\"https://allswap.io/tools/address-validator\" rel=\"noopener noreferrer\" target=\"_blank\">AllSwap Address Validator</a></li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "8dc1070c0c9fc7e11efd50a7809182dc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "4bf8b1a7f204182cd541aa8282d1ead2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='bkHC-0' random-id='f20c6345-3fe9-836d-2ba5-dbfa449dbad9'><marimo-dropdown data-initial-value='&#91;&quot;Bitcoin Bech32 (1-char typo)&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eScenario Preset&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Bitcoin Bech32 (1-char typo)&quot;,&quot;TRON TRC-20 (1-char typo)&quot;,&quot;Ethereum (vanity address poisoning)&quot;,&quot;Stellar StrKey (memo reminder + checksum)&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "e7486122a015baf10e167f6b2ce09b6c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='lEQa-0' random-id='9bf40b35-791a-186d-c598-9c48c320659b'><marimo-text data-initial-value='&quot;bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4&quot;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eTrusted Reference Address&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-placeholder='&quot;&quot;' data-kind='&quot;text&quot;' data-full-width='true' data-disabled='false' data-debounce='true'></marimo-text></marimo-ui-element><marimo-ui-element object-id='lEQa-1' random-id='fed77103-5738-b13c-7ced-ad9c83e02f73'><marimo-text data-initial-value='&quot;bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t5&quot;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eCandidate / Pasted Address&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-placeholder='&quot;&quot;' data-kind='&quot;text&quot;' data-full-width='true' data-disabled='false' data-debounce='true'></marimo-text></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "fd711bf4b86cf89ccf1979e1633c3d89",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='PKri-0' random-id='0cb8091a-b5b0-cb73-48f7-7f65fd90c216'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Input&#92;&quot;:&#92;&quot;Trusted Reference&#92;&quot;,&#92;&quot;Regex Pass&#92;&quot;:true,&#92;&quot;Checksum Pass&#92;&quot;:true,&#92;&quot;Detail&#92;&quot;:&#92;&quot;Valid Bech32 (BIP-173)&#92;&quot;},{&#92;&quot;Input&#92;&quot;:&#92;&quot;Candidate / Pasted&#92;&quot;,&#92;&quot;Regex Pass&#92;&quot;:true,&#92;&quot;Checksum Pass&#92;&quot;:false,&#92;&quot;Detail&#92;&quot;:&#92;&quot;Bech32/Bech32m BCH checksum mismatch&#92;&quot;}&#93;&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-show-filters='false' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element><marimo-callout-output data-html='&quot;&#92;u003cspan&#92;u003ePrefix/Suffix Spoof Risk: **False** (6-char prefix match: `True`, 5-char suffix match: `False`)&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;warn&quot;'></marimo-callout-output></div>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
