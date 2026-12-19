@@ -97,6 +97,7 @@ uvx marimo edit --sandbox <notebook>
 | dltHub + Hugging Face | Curate Hugging Face datasets with dltHub pipelines and data quality checks. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/external/dlthub-huggingface.py) |
 | Sketch Vectorization | Convert hand-drawn sketches to SVG curves with a CNN and hypergraph optimization. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/external/sketch-vectorization.py) |
 | OpenRouter Image Bake-off | Compare three OpenRouter image models side-by-side, then refine the winner with sketch annotations. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/external/openrouter-image-bakeoff.py) |
+| Hyperliquid vs Lighter BTC Books | Compare BTC spread and top-of-book size on two perpetual venues with DuckDB over public Parquet. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/external/hyperliquid-lighter-btc-book.py) |
 
 ## Geo
 
