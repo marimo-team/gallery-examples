@@ -1,0 +1,107 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "dbc7f4f50c9f2ecbbeedf405f56a2018"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "3c3dcd2a039d72acecc95ee0f67fb214",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "1b79a9fc80e956e9ebfcfb4e1e7a6afa",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"did-a-third-of-the-boys-escape-the-school-flu-of-1978\">Did a third of the boys escape the school flu of 1978?</h1>\n<span class=\"paragraph\">In January 1978, influenza swept through an English boarding school of\n<strong>763 boys</strong> living in <strong>11 houses</strong> (one junior house of 113 and ten houses\nof about 65). Over two weeks, <strong>512 boys fell ill</strong>, peaking at <strong>298 in\nbed</strong> on 27 January (<em>BMJ</em>, 1978).</span>\n<span class=\"paragraph\">The daily bed counts are one of epidemiology's most famous textbook SIR\nexamples \u2014 yet that classic fit predicts <strong>744 boys ill</strong>, leaving <strong>232\nmissing sick boys</strong>. Below we build the school boy-by-boy in\n<a href=\"https://github.com/a11to1n3/AMBER\" rel=\"noopener noreferrer\" target=\"_blank\">AMBER ABM</a> (a columnar agent-based\nframework built on Polars) to see <em>why</em> daily counts cannot tell what\nhappened \u2014 and how realistic influenza biology narrows five competing\nexplanations down to three.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "e52e32190d768d1bee8d336af8c37eb5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "997c5b37bed90179ddc50918f6576ad2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "64babd17163517995c159be008b5fdc1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "e9f389d1658f31a9c856ed3be4767acb",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "20fd594a54ac335cac127266c7c25b07",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "5b799d1e051f1ce04475209f3c09e195",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "b5cf850ec5ff6decabac63ad9f0b647a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "8c7b82d0637e847c29e6c36aed5f83eb",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "640e408c90e044cfaea1f262af372f91",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "ad725cb6a24ccd9f650db26fade36065",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "375e3821812f145eae31ceef136d130d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "8903adabddebc173f6c15c35efeed3ce",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"what-the-counts-can-and-cannot-tell-us\">What the counts can (and cannot) tell us</h2>\n<ul>\n<li><strong>All alike</strong> and <strong>separate houses</strong> can only hit 512 ill boys by\n  shrinking the generation time to <strong>~0.6\u20130.7 days</strong> \u2014 far faster than human\n  influenza shedding allows.</li>\n<li><strong>Prior immunity</strong>, <strong>varied susceptibility</strong>, and <strong>silent carriers</strong> all\n  fit the daily bed counts, convalescents, and total ill equally well inside\n  the <strong>1.5\u20132.7 day</strong> window (marginal-median presets above sit near\n  ~1.6 days; full posterior medians in the case study are ~1.9\u20132.0 days).</li>\n<li>Daily counts alone cannot distinguish them \u2014 blood samples can. At\n  Christ's Hospital boarding school the same winter, 27 of 29 boys had\n  antibodies, and 6 of those 27 had no symptoms (Davies et al., 1984).</li>\n</ul>\n<h3 id=\"references\">References</h3>\n<ul>\n<li><em>British Medical Journal</em> (1978). Influenza in a boarding school. <em>BMJ</em>, 1(6112), 587.</li>\n<li>Avilov, K. K., et al. (2024). The 1978 English boarding school influenza outbreak: where the classic SEIR model fails. <em>J. R. Soc. Interface</em>, 21, 20240394.</li>\n<li>Beaumont, M. A., et al. (2009). Adaptive approximate Bayesian computation. <em>Biometrika</em>, 96, 983\u2013990.</li>\n<li>Carrat, F., et al. (2008). Time lines of infection and disease in human influenza. <em>Am. J. Epidemiol.</em>, 167(7), 775\u2013785.</li>\n<li>Davies, J. R., Grilli, E. A., &amp; Smith, A. J. (1984). Influenza A: infection and reinfection. <em>J. Hygiene</em>, 92, 125\u2013127.</li>\n<li>Full AMBER ABM case study (14 million simulated schools on GPU): <a href=\"https://ambr.readthedocs.io/en/stable/science/school_flu.html\" rel=\"noopener noreferrer\" target=\"_blank\">school_flu.html</a></li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

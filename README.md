@@ -56,6 +56,7 @@ uvx marimo edit --sandbox <notebook>
 | Suguru | Interactive Suguru puzzle solver and generator. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/analysis/suguru/notebook.py/wasm) |
 | ARC-Easy LLM | Prompt repetition experiment on ARC-Easy multiple-choice questions. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/analysis/arc-easy-llm.py) |
 | Simpson's Paradox | Bayesian analysis of Simpson's paradox with PyMC. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/analysis/simpsons-paradox.py) |
+| 1978 Boarding-School Flu | Simulate five competing explanations for the 1978 flu outbreak boy-by-boy with AMBER and Polars. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/analysis/school-flu-1978.py) |
 
 ## 3D
 
