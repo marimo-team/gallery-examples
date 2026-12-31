@@ -1,0 +1,126 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "3cb5027e92247ecbf10d2d1980b32f0c"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "a5fd929e9ebef27d6a39b33ce392407a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"can-two-workers-finish-six-reports-on-time\">Can two workers finish six reports on time?</h1>\n<span class=\"paragraph\">Six requests arrive in ten seconds. The first free worker takes the next\nreport in arrival order. Each deadline runs from arrival to finish.\nHow much sooner does report F finish with a third worker?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "0b17eedf8308b24820c8361ededfc4b1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "807de0b192770bfeb6090cb883c33bc4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "b13e875af508c52120aeae7a11afc9e1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: flex-start;align-items: normal;flex-wrap: wrap;gap: 2rem'><marimo-ui-element object-id='lEQa-0' random-id='f96599f2-cbcd-a581-2edb-9096e773d7e7'><marimo-slider data-initial-value='2' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eWorkers&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='1' data-stop='6' data-step='1' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='lEQa-1' random-id='3415222c-18e1-65a2-512d-4bafc28de1c4'><marimo-slider data-initial-value='60' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eDeadline in seconds&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='30' data-stop='120' data-step='1' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "011ae6677a7b759cad1d3e143900a982",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "0fa8e6ac69214aedd4800941a7b5c72c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>1 of 6 late</strong> \u00b7 Longest wait <strong>47 s</strong> \u00b7 Fewest workers <strong>3</strong></span>\n<span class=\"paragraph\">Stripes show waiting, solid bars show running and the vertical line marks\neach deadline. W identifies the worker.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "7342b994ef11b9c2beef24229fb9c3c5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "\n<div style=\"overflow-x:auto\">\n<table aria-label=\"Report schedule in seconds\" style=\"width:100%;min-width:28rem;font-size:.9rem\">\n  <thead><tr>\n    <th scope=\"col\">Report</th>\n    <th scope=\"col\" style=\"width:60%;min-width:5rem\">\n      <div style=\"display:flex;justify-content:space-between\">\n        <span>0 s</span><span>130 s</span>\n      </div>\n    </th>\n    <th scope=\"col\">Wait + run</th><th scope=\"col\">Result</th>\n  </tr></thead>\n  <tbody>\n    <tr>\n      <th scope=\"row\">A \u00b7 W1</th>\n      <td>\n        <div role=\"img\" aria-label=\"Arrives at 0 s, starts at 0 s,\n            finishes at 45 s, due at 60 s\"\n            style=\"position:relative;height:1rem;background:rgba(128,128,128,.12)\">\n          <span style=\"position:absolute;inset-block:0;left:0.0000%;\n            width:0.0000%;background:repeating-linear-gradient(\n            135deg,currentColor 0 1px,transparent 1px 5px)\"></span>\n          <span style=\"position:absolute;inset-block:0;left:0.0000%;\n            width:34.6154%;background:#0d9488\"></span>\n          <span style=\"position:absolute;inset-block:-.2rem;left:46.1538%;\n            border-left:2px solid currentColor\"></span>\n        </div>\n      </td>\n      <td>0 + 45 s</td><td>On time</td>\n    </tr>\n    \n    <tr>\n      <th scope=\"row\">B \u00b7 W2</th>\n      <td>\n        <div role=\"img\" aria-label=\"Arrives at 0 s, starts at 0 s,\n            finishes at 30 s, due at 60 s\"\n            style=\"position:relative;height:1rem;background:rgba(128,128,128,.12)\">\n          <span style=\"position:absolute;inset-block:0;left:0.0000%;\n            width:0.0000%;background:repeating-linear-gradient(\n            135deg,currentColor 0 1px,transparent 1px 5px)\"></span>\n          <span style=\"position:absolute;inset-block:0;left:0.0000%;\n            width:23.0769%;background:#0d9488\"></span>\n          <span style=\"position:absolute;inset-block:-.2rem;left:46.1538%;\n            border-left:2px solid currentColor\"></span>\n        </div>\n      </td>\n      <td>0 + 30 s</td><td>On time</td>\n    </tr>\n    \n    <tr>\n      <th scope=\"row\">C \u00b7 W2</th>\n      <td>\n        <div role=\"img\" aria-label=\"Arrives at 0 s, starts at 30 s,\n            finishes at 48 s, due at 60 s\"\n            style=\"position:relative;height:1rem;background:rgba(128,128,128,.12)\">\n          <span style=\"position:absolute;inset-block:0;left:0.0000%;\n            width:23.0769%;background:repeating-linear-gradient(\n            135deg,currentColor 0 1px,transparent 1px 5px)\"></span>\n          <span style=\"position:absolute;inset-block:0;left:23.0769%;\n            width:13.8462%;background:#0d9488\"></span>\n          <span style=\"position:absolute;inset-block:-.2rem;left:46.1538%;\n            border-left:2px solid currentColor\"></span>\n        </div>\n      </td>\n      <td>30 + 18 s</td><td>On time</td>\n    </tr>\n    \n    <tr>\n      <th scope=\"row\">D \u00b7 W1</th>\n      <td>\n        <div role=\"img\" aria-label=\"Arrives at 5 s, starts at 45 s,\n            finishes at 57 s, due at 65 s\"\n            style=\"position:relative;height:1rem;background:rgba(128,128,128,.12)\">\n          <span style=\"position:absolute;inset-block:0;left:3.8462%;\n            width:30.7692%;background:repeating-linear-gradient(\n            135deg,currentColor 0 1px,transparent 1px 5px)\"></span>\n          <span style=\"position:absolute;inset-block:0;left:34.6154%;\n            width:9.2308%;background:#0d9488\"></span>\n          <span style=\"position:absolute;inset-block:-.2rem;left:50.0000%;\n            border-left:2px solid currentColor\"></span>\n        </div>\n      </td>\n      <td>40 + 12 s</td><td>On time</td>\n    </tr>\n    \n    <tr>\n      <th scope=\"row\">E \u00b7 W2</th>\n      <td>\n        <div role=\"img\" aria-label=\"Arrives at 10 s, starts at 48 s,\n            finishes at 58 s, due at 70 s\"\n            style=\"position:relative;height:1rem;background:rgba(128,128,128,.12)\">\n          <span style=\"position:absolute;inset-block:0;left:7.6923%;\n            width:29.2308%;background:repeating-linear-gradient(\n            135deg,currentColor 0 1px,transparent 1px 5px)\"></span>\n          <span style=\"position:absolute;inset-block:0;left:36.9231%;\n            width:7.6923%;background:#0d9488\"></span>\n          <span style=\"position:absolute;inset-block:-.2rem;left:53.8462%;\n            border-left:2px solid currentColor\"></span>\n        </div>\n      </td>\n      <td>38 + 10 s</td><td>On time</td>\n    </tr>\n    \n    <tr>\n      <th scope=\"row\">F \u00b7 W1</th>\n      <td>\n        <div role=\"img\" aria-label=\"Arrives at 10 s, starts at 57 s,\n            finishes at 72 s, due at 70 s\"\n            style=\"position:relative;height:1rem;background:rgba(128,128,128,.12)\">\n          <span style=\"position:absolute;inset-block:0;left:7.6923%;\n            width:36.1538%;background:repeating-linear-gradient(\n            135deg,currentColor 0 1px,transparent 1px 5px)\"></span>\n          <span style=\"position:absolute;inset-block:0;left:43.8462%;\n            width:11.5385%;background:#0d9488\"></span>\n          <span style=\"position:absolute;inset-block:-.2rem;left:53.8462%;\n            border-left:2px solid currentColor\"></span>\n        </div>\n      </td>\n      <td>47 + 15 s</td><td><b>2 s late</b></td>\n    </tr>\n    </tbody>\n</table>\n</div>\n"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "8aaf871b408822a673ddf99fe4bd8714",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"follow-report-f-with-a-60-s-deadline\">Follow report F with a 60 s deadline</h3>\n<span class=\"paragraph\">With two workers, F waits <strong>47 s</strong> and runs for <strong>15 s</strong>,\nmissing the 60 s deadline by <strong>2 s</strong>. With three,\nF waits <strong>20 s</strong> and finishes <strong>35 s</strong> after arrival.</span>\n<span class=\"paragraph\"><strong>Try 44 s.</strong> Report A alone takes 45 s. Even a worker\nready at arrival will miss that deadline. Finishing exactly on time counts.</span>\n<span class=\"paragraph\">This replay assumes equally fast workers, an empty queue and no startup\ntime, retries or competition for resources.</span>\n<span class=\"paragraph\">Synthetic timings from <a href=\"https://github.com/primitivesystemsdev/examples/blob/eb80d0b91d8a46dd7d6ce48e42e767986014ae56/examples/dify/worker_planner/planner.py\" rel=\"noopener noreferrer\" target=\"_blank\">Primitive\u2019s six-report example</a>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
