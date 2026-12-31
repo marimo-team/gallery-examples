@@ -36,6 +36,7 @@ uvx marimo edit --sandbox <notebook>
 | Elastic Net for the TSP | Draw cities and watch Durbin & Willshaw's elastic net unfurl a tour through them. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/algorithms/elastic-net-tsp.py/wasm) |
 | Circle Genetic Art | Rebuild an image from translucent circles or squares with a hill climber. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/algorithms/circle-genetic-art.py/wasm) |
 | 2D Character Embeddings | Train a tiny next-character predictor and watch a 2D embedding form for each letter. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/algorithms/char-embeddings-2d.py) |
+| Report queue | Change the worker count and deadline to see which reports finish on time. | [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/marimo-team/gallery-examples/blob/main/notebooks/algorithms/report-queue.py) |
 
 ## Research papers
 
